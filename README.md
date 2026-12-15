@@ -15,7 +15,11 @@ I believe in learning by building, documenting, and continuously improving techn
 * CompTIA A+
 * CompTIA Network+
 * CompTIA Security+
-* ITIL 4 Foundation
+* CompTIA Project+
+* ITIL 4 Foundations
+* Linux Essentials
+* CySA+ expected completion February 2027
+* Pentest+ expected completion March 2027
 
 ---
 
@@ -23,7 +27,7 @@ I believe in learning by building, documenting, and continuously improving techn
 
 Bachelor of Science in Cybersecurity
 Western Governors University (WGU)
-Expected Graduation: October 2026
+Expected Graduation: March 2027
 
 ---
 
